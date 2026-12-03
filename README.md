@@ -23,3 +23,15 @@ Rust 2024 for Rust code; no Python source, scripts or tooling. For initialized C
 ## Readiness
 
 Development only. Use synthetic data and simulated funds; no production, custody, licensing or regulated-service claims until independently approved.
+
+## Ownership and integration boundaries
+
+Public research communication only; `ah-holdings` supplies approved product scope, and product repositories supply accurate capability descriptions. No connection to ledger, wallet or identity services is needed for the static site.
+
+## Implementation baseline and next milestones
+
+A static prototype was proposed in PR #1; this document does not assert public deployment or product availability.
+
+Review accessible HTML/CSS, legal branding and disclosures; add static-site tests; deploy only after content approval. Do not collect customer information.
+
+Keep the status and links current when a contract or milestone changes. All examples and tests must use synthetic data; no live financial operations.
