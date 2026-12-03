@@ -39,3 +39,19 @@ A static prototype was proposed in PR #1; this document does not assert public d
 Review accessible HTML/CSS, legal branding and disclosures; add static-site tests; deploy only after content approval. Do not collect customer information.
 
 Keep the status and links current when a contract or milestone changes. All examples and tests must use synthetic data; no live financial operations.
+
+## Engineering context and integration contract
+
+**Layer:** Public communications. Corporate governance approves product claims; product repositories supply accurate capability facts. The website is not a banking application.
+
+### Representative scenario
+
+A visitor reads about startup financing: clearly identify proposed loan terms and research-only status, with no application or payment collection.
+
+### Next acceptance gate
+
+Validate accessibility, static assets, links, disclosures and deployment status.
+
+### Contribution and evidence
+
+Keep the existing current-status section accurate. Review the [engineering charter](https://github.com/atto-holdings/.github/blob/main/AGENTS.md), [group architecture](https://github.com/atto-holdings/atto-holdings-docs) and [production gates](https://github.com/atto-holdings/ah-holdings/blob/main/PRODUCTION-GATES.md). This scenario is a target, not an assertion that it executes today. Changes must preserve privacy, explicit authorization and synthetic-only operation. No Python.
