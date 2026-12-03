@@ -20,6 +20,10 @@ Organization policy: [.github](https://github.com/atto-holdings/.github). Archit
 
 Rust 2024 for Rust code; no Python source, scripts or tooling. For initialized Cargo projects: `cargo fmt --all -- --check`, `cargo clippy --all-targets --all-features -- -D warnings`, `cargo test --all-targets --all-features`. Add repository-specific invariant and integration tests; apply organization checks to non-Cargo repositories.
 
+## Current implementation (December 3, 2026)
+
+The corporate website prototype is proposed in [PR #1](https://github.com/atto-holdings/atto-holdings.github.io/pull/1). Public deployment and executed validation remain unverified.
+
 ## Readiness
 
 Development only. Use synthetic data and simulated funds; no production, custody, licensing or regulated-service claims until independently approved.
